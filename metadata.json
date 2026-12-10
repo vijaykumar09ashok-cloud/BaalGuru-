@@ -1,0 +1,6 @@
+{
+  "name": "BaalGuru Smart Kids",
+  "description": "100% offline kids foundation and spoken English tuition app for Nursery, LKG, and UKG with Chintu Sir, animated rhymes, phonics, Hindi varnamala, smart maths, GK, neon slate, and sticker book.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

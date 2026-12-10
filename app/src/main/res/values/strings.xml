@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">BaalGuru Smart Kids</string>
+    <string name="nav_back">Go back</string>
+    <string name="toggle_day_night">Toggle day and night sky</string>
+    <string name="toggle_voice_mode">Switch Chintu Sir voice mode</string>
+    <string name="repeat_speech">Listen again</string>
+    <string name="open_stickers">Open 3D Sticker Book</string>
+    <string name="open_quiz">Start Daily Tuition Test</string>
+    <string name="your_turn_to_speak">Your Turn to Speak!</string>
+    <string name="clear_slate">Clear slate</string>
+    <string name="undo_stroke">Undo last stroke</string>
+</resources>
